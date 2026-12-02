@@ -2,7 +2,7 @@
 
 Scientific Python notebooks implementing classical numerical methods and computational physics simulations.
 
-This repository contains a collection of cleaned and documented notebooks based on undergraduate Physics coursework. The notebooks cover polynomial interpolation, numerical integration, ordinary differential equation solvers and stochastic simulation.
+This repository contains a collection of cleaned and documented notebooks based on undergraduate Physics coursework. The notebooks cover polynomial interpolation, numerical integration, ordinary differential equation solvers and Monte Carlo simulation.
 
 The goal of this project is to demonstrate a clear scientific-computing workflow using Python, NumPy, SciPy and Matplotlib.
 
@@ -99,9 +99,9 @@ Main topics:
 
 The notebook highlights the behaviour and accuracy of different numerical schemes for initial-value problems.
 
-### 04 — Stochastic Harmonic Oscillator
+### 04 — Stochastic Harmonic Oscillator (Monte Carlo Simulation)
 
-This notebook studies a simple harmonic oscillator with stochastic variation in the initial position.
+This notebook uses basic Monte Carlo simulation to propagate uncertainty in the initial position of a simple harmonic oscillator. Ten randomly sampled initial positions are passed through a deterministic ODE solver to estimate position and velocity percentiles. The small ensemble is illustrative; statistical convergence is not assessed.
 
 Main topics:
 
@@ -109,6 +109,7 @@ Main topics:
 - Conversion to a first-order system
 - SciPy `solve_ivp`
 - Stochastic initial conditions
+- Monte Carlo uncertainty propagation
 - Normal-distribution sampling
 - Percentile analysis
 - Visualisation of stochastic trajectories
